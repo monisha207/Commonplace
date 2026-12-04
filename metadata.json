@@ -1,0 +1,6 @@
+{
+  "name": "Commonplace",
+  "description": "Editorial quote generator with live external API integration, payload normalization inspector, and persistent SQLite archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
